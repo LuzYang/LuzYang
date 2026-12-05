@@ -1,16 +1,17 @@
-## Hi there 👋
-I am a first-year student majoring in Industrial Information Technology, at [LAB University of Applied Sciences](https://lab.fi/en). I hope that one day I can create **my own AI model** for self-dialogue and other interesting AI tools.
-<!--
-**LuzYang/LuzYang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi! 👋 I'm Yingying Yang
 
-Here are some ideas to get you started:
+I am currently pursuing a Bachelor's degree in **Industrial Information Technology (IIT)** at **LAB University of Applied Sciences**. Previously, I worked as an accountant at a multinational Japanese company for nearly three years.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Current Focus & Interests
+
+* **Embedded Systems (MCU):**
+  During my studies, I gradually developed a strong interest in embedded systems. I really enjoy the idea of using programming to control the physical world. I am currently learning **C**, **MCU**, and **FreeRTOS**, with the goal of building a complete MCU-based embedded project to deepen my practical experience.
+
+* **Financial Automation:**
+  This was my original motivation for learning programming. Drawing from my accounting background, I aim to improve work efficiency by optimizing repetitive workflows and using code to automate routine financial tasks.
+
+---
+
+I look forward to the opportunity to work together! 👏
